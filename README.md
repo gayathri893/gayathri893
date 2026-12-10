@@ -1,4 +1,5 @@
-![MasterHead](https://cdn.vectorstock.com/i/500p/23/07/web-blue-banner-software-ui-and-development-vector-42172307.jpg)
+<img width="1493" height="640" alt="watermarked_img_3878499545239141729" src="https://github.com/user-attachments/assets/659cedd6-163c-4a71-a805-c3c0f9304a02" />
+
 
 <h1 align="center">Hi 👋, I'm Gayathri Gajula</h1>
 
@@ -141,16 +142,13 @@ I am a motivated and enthusiastic Software Engineer based in **Bangalore, India*
 
 ## 📊 GitHub Stats
 
-<p>
-<img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=gayathri893&show_icons=true&locale=en&layout=compact" alt="gayathri893" />
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gayathri893&theme=tokyonight" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gayathri893&theme=tokyonight" alt="GitHub Stats" />
 </p>
 
-<p>
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=gayathri893&show_icons=true&locale=en" alt="gayathri893" />
-</p>
-
-<p>
-<img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=gayathri893" alt="gayathri893" />
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gayathri893&theme=tokyonight" alt="GitHub Streak" />
 </p>
 
 ---
